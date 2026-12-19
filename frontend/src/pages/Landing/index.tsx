@@ -429,6 +429,11 @@ export default function Landing() {
 <>Start 14-day free trial <FiArrowRight aria-hidden="true" /></>
               )}
             </button>
+
+            <p className="landing__existing">
+              After checkout we&rsquo;ll email this address a link to set your password and open
+              your workspace. If it isn&rsquo;t in your inbox within a few minutes, check spam.
+            </p>
           </form>
 
           <p className="landing__existing">
